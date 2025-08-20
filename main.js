@@ -45,7 +45,7 @@ function generateKey(text, index) {
     // Remove special characters and convert to lowercase
     let key = text
         .trim()
-        .toLowerCase()
+        .toUpperCase()
         .replace(/[^\w\s]/g, '') // Remove special characters except spaces
         .replace(/\s+/g, '_') // Replace spaces with underscores
         .replace(/_+/g, '_') // Replace multiple underscores with single
