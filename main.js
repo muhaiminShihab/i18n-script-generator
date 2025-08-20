@@ -61,7 +61,7 @@ function generateKey(text, index) {
         key = key.substring(0, 50);
     }
     
-    return `i18n_${key}`;
+    return `${key}`;
 }
 
 // Validate input
